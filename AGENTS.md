@@ -1,5 +1,24 @@
 # AGENTS.md
 
+
+This file defines how AI agents must operate inside this repository.
+It does not redefine coding or design rules. It points to their sources.
+
+## Source of truth (must follow)
+AI agents MUST follow these instruction files:
+
+1) `general.instructions.md`
+  - Global rules that apply to all files and workflows
+
+2) `co-pilot-instructions.md`
+  - Architecture, folder structure, and Copilot-specific behavior
+
+3) `springboot.instuctions.md`
+  - Spring Boot framework coding standards and conventions
+
+4) `shell.instructions.md`
+  - unix shell scripting standards and conventions
+
 ## Project Overview
 This is a standard Maven-based Java project (`TestCoPilot`) with a basic structure:
 - `src/main/java/`: Main application code
