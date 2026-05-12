@@ -17,7 +17,7 @@ AI agents MUST follow these instruction files:
   - Spring Boot framework coding standards and conventions
 
 4) `shell.instructions.md`
-  - unix shell scripting standards and conventions
+  - Unix shell scripting standards and conventions
 
 ## Project Overview
 This is a standard Maven-based Java project (`TestCoPilot`) with a basic structure:
@@ -170,7 +170,7 @@ Key configuration in `pom.xml`:
 - Use `@WebMvcTest(ControllerClass.class)` for testing Spring MVC controllers.
 - Use `@SpringBootTest` for integration tests that require the Spring context.
 - Use `given/when/then` structure in test methods for clarity.
-- Method naming could follow snake_case or camelCaset convention for test methods (e.g., `get_user_by_id_ok`, `get_user_by_id_not_found_ko`).
+- Method naming could follow snake_case or camelCase convention for test methods (e.g., `get_user_by_id_ok`, `get_user_by_id_not_found_ko`).
 - Avoid reflection in tests.
 - Avoid business logic in tests; focus on behavior verification.
 
